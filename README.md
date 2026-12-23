@@ -1,16 +1,33 @@
-## Hi there 👋
+# Ahmed Abu Lmajd
 
-<!--
-**ahmedabulmajd/ahmedabulmajd** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+قناة أندرويد تقنية للمكفوفين
 
-Here are some ideas to get you started:
+العمل لصالح الاشخاص ذوي الاعاقة البصرية وضعاف البصر في مجال التقنية و تكنولوجيا الهواتف الذكية العاملة بنظام Android
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## تطبيقات
+
+التطبيقات هتنزل هنا.
+
+## ألعاب المكفوفين
+
+ألعاب المكفوفين اللي بعملها هتنزل هنا.
+
+- أرخبيل
+- مزرعتي
+- البقاء
+- المحارب
+- لعبة كرة القدم
+
+## أخبار تقنية
+
+الأخبار التقنية هتنزل هنا.
+
+## محركات الكلام
+
+محركات الكلام هتنزل هنا.
+
+- Fly TTS
+
+[الانضمام لقناة المطور على التليجرام](https://t.me/AndroidAccessibility)
+
+حقوق النشر أحمد أبو المجد 2026
